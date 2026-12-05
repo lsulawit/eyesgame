@@ -1,7 +1,9 @@
-# EyeQuest IV — Crystal Challenge
+# EyeQuest 2 · 眼科魔法学院
 
-1. Upload `index.html` and `.nojekyll` to a GitHub repository.
-2. Settings → Pages → Deploy from a branch → main / (root).
-3. Sign in with lucky / 2547.
+เปิด index.html หรืออัปโหลดไฟล์ใน ZIP ทั้งหมดลง root ของ GitHub repository แล้วตั้ง Settings → Pages → Deploy from a branch → main / root.
 
-154 questions with four handcrafted Chinese choices each. The distractors are synthetic study traps, not facts. Pinyin is automatically generated; Thai is provided for question and correct answer, not for individual distractors. Practice, recall and deferred-feedback exam modes; bookmarks, error review, history, elapsed active answer time, source notes and images. Progress is stored locally. Old unfinished sessions are cleared because the choices have changed; XP/mastery are retained when localStorage is shared. Password is client-side only, not server authentication. Verify source distribution rights before publishing publicly.
+- 154 ข้อจากชุดเดิม / ห้องเรียน / ไฮไลต์จากชีท PDF 66 หน้า / ภาพหน้าต้นฉบับ
+- เปิดปิดภาษาไทยและพินอินแยกกัน; ข้อความไฮไลต์เพิ่มเติมเป็นข้อความต้นฉบับและพินอินอัตโนมัติ ไม่ได้แปลไทยครบทุกบรรทัด
+- ทุกอย่างรวมใน index.html ไม่ต้องใช้ API หรืออินเทอร์เน็ตเมื่อเปิดไฟล์ในเบราว์เซอร์
+- บันทึกคะแนนบนเครื่อง (localStorage); ตัวเลือกหลอกมาจากคลังคำตอบเดิม
+- หากเผยแพร่สาธารณะ โปรดตรวจสอบสิทธิ์ในการเผยแพร่ชีทที่แนบในเกมก่อน
