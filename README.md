@@ -1,5 +1,5 @@
-# EyeQuest X — Premium Crystal UI
-อัปโหลดโฟลเดอร์นี้ขึ้น GitHub Pages หรือ Vercel ได้เลย
-- ไฟล์หลัก: `index.html`
-- Username: `lucky`
-- Password: `2547`
+# EyeQuest 11 Mockup Pro
+- เปิด `index.html`
+- user: lucky
+- password: 2547
+- เหมาะสำหรับ GitHub Pages / Vercel
