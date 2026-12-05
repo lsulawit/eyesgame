@@ -1,9 +1,7 @@
-# EyeQuest VI — Crystal Raid
+# EyeQuest VII — Pencil Academy
 
-Upload index.html to your GitHub Pages repository root. No build step or API key needed.
+Deploy `index.html` to GitHub Pages. Login is unchanged from previous versions.
 
-Existing login: lucky / 2547 (client-side gate only; not secure authentication).
+Open 书写考场 (ฝึกเขียนจีน) on the home screen. Choose a written exam A–E (16 prompts, 45 points each), or write answers to the original 154 questions by chapter. Use an Apple Pencil, mouse, or switch on finger input. The writing canvas supports pen, eraser, undo, line size, grid, ruled paper and blank paper. Scroll outside the paper. Each stroke is stored locally in the browser; scores are self-assessed. Export individual handwriting pages as PNG. Practice mode reveals answers per question; strict mode reveals after submission.
 
-New: Crystal Raid, 3 bosses, HP, MP, tactical skills and turn-based battles; detailed per-choice Thai rationales and pinyin in practice and Final Exam review. Original source excerpts and study modes retained.
-
-The five final exam papers keep their original scoring. Written answers require self-assessment. Source images are included; verify permission before public deployment. Pinyin and explanations are study aids; review source for exact wording.
+No server-side handwriting recognition. Login is a client-side gate, not security. Local data is not synchronized between devices and may be cleared or limited by browser storage. Test conducted in a simulated browser with source images removed and mocked storage; Apple Pencil hardware and actual GitHub deployment are untested. Original source images remain embedded in the deliverable. Check permission before publicly hosting the notes.
