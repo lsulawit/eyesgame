@@ -1,9 +1,5 @@
-# EyeQuest 2 · 眼科魔法学院
+EyeQuest V — Grand Final
 
-เปิด index.html หรืออัปโหลดไฟล์ใน ZIP ทั้งหมดลง root ของ GitHub repository แล้วตั้ง Settings → Pages → Deploy from a branch → main / root.
+Deploy index.html and .nojekyll to a GitHub Pages repository root. Login as before.
 
-- 154 ข้อจากชุดเดิม / ห้องเรียน / ไฮไลต์จากชีท PDF 66 หน้า / ภาพหน้าต้นฉบับ
-- เปิดปิดภาษาไทยและพินอินแยกกัน; ข้อความไฮไลต์เพิ่มเติมเป็นข้อความต้นฉบับและพินอินอัตโนมัติ ไม่ได้แปลไทยครบทุกบรรทัด
-- ทุกอย่างรวมใน index.html ไม่ต้องใช้ API หรืออินเทอร์เน็ตเมื่อเปิดไฟล์ในเบราว์เซอร์
-- บันทึกคะแนนบนเครื่อง (localStorage); ตัวเลือกหลอกมาจากคลังคำตอบเดิม
-- หากเผยแพร่สาธารณะ โปรดตรวจสอบสิทธิ์ในการเผยแพร่ชีทที่แนบในเกมก่อน
+Five mock papers: 35 single choice, 10 multiple choice, 5 term definitions, 10 blanks, 1 short answer (100 points). All 154 original bank IDs occur in single-choice sections across A–E; E includes Maybe Exam. Written responses are self-scored. Multiple-answer questions require an exact set; fill-ins use accepted answer strings. Timer counts up including breaks. Progress is local to browser. Client-only gate, not security. Embedded study material: verify permission before public publishing.
