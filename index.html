@@ -148,6 +148,175 @@ body{background:linear-gradient(180deg,#f6f0ff 0,#f7f2ff 28%,#f8f5ff 100%)}
 @media (max-width:560px){.home .top{padding:10px 12px}.home .banner{padding:20px 18px 16px}.home .banner h2{font-size:2.05rem}.stats{gap:10px}.stat{padding:14px}.v9-mission{padding:14px;border-radius:26px}.v9-primary-actions{grid-template-columns:1fr 1fr;gap:10px}.v9-cta{min-height:100px;padding:14px}.v9-cta .icon{width:40px;height:40px;font-size:20px;margin-bottom:10px}.v9-subcard{padding:13px}.clean-map-toolbar{padding-bottom:10px}.clean-map-board{width:680px;height:1600px}.clean-zone{width:160px;padding:12px 12px 14px;border-radius:24px}.clean-zone .totem{width:48px;height:48px;font-size:24px}.clean-zone .cn{font-size:1rem}.clean-zone .th{font-size:.76rem}.clean-map-foot{font-size:.8rem}}
 </style>
 
+
+<style id="premiumV10Style">
+/* ===== Premium Crystal UI V10 ===== */
+:root{
+  --v10-bg:#2b1952;
+  --v10-panel:#fff8ff;
+  --v10-ink:#4d3475;
+  --v10-sub:#6e6182;
+  --v10-purple1:#6e47c8;
+  --v10-purple2:#a06fea;
+  --v10-lilac:#e7d5ff;
+  --v10-gold1:#fff1ae;
+  --v10-gold2:#ffcb63;
+  --v10-gold3:#d58939;
+  --v10-line:#e6d8f7;
+  --v10-shadow:0 10px 0 #cbb0eb,0 24px 42px #3c215c22;
+}
+body{background:radial-gradient(circle at 10% 10%,#f3e6ff 0,#f6f0ff 28%,#f8f5ff 100%);color:var(--v10-ink)}
+.btn,.iconbtn,.chip,.stage,.mode,.stat,.question-card,.feedback,.gate,.banner,.top,.game-nav,.battle-launch,.study-hero,.study-controls,.tabbar button,#studyContent .card,.source-excerpt,dialog,.final-card,.ink-panel,.ink-cover,.raid-panel,.raid-cover{border-radius:22px}
+.btn{font-weight:950}
+.btn.gold{background:linear-gradient(180deg,var(--v10-gold1),var(--v10-gold2));box-shadow:0 7px 0 var(--v10-gold3),0 16px 35px #f3b74c40;color:#5b337c;border:2px solid #ffe7a8}
+.btn.primary{background:linear-gradient(180deg,#a879ff,#764ad4);box-shadow:0 7px 0 #5933b0,0 16px 35px #764ad446;color:#fff;border:2px solid #ddc8ff}
+.btn.flat{background:linear-gradient(180deg,#ffffff,#f0e7ff);box-shadow:0 5px 0 #ddcff0;color:#6a5193;border:1px solid #eadcf9}
+.iconbtn{background:linear-gradient(180deg,#ffffff,#f1e7ff);border:2px solid #fff;box-shadow:0 5px 0 #dccdf0;color:#6b4e99}
+.chip{background:linear-gradient(180deg,#fff,#f2eaff);border:1px solid #eadcf9;box-shadow:0 4px 0 #e2d2f4;color:#6d5298;font-weight:900}
+/* intro */
+.hero{background:radial-gradient(ellipse at 50% 8%,#7c5fd4 0,#4b2d85 32%,#261646 70%,#1c1336 100%);padding-inline:14px}
+.hero::before{background:radial-gradient(circle at 18% 18%,#ffcff055,transparent 28%),radial-gradient(circle at 86% 14%,#95d6ff44,transparent 22%),linear-gradient(180deg,transparent 0,transparent 45%,#d095ff11 100%)}
+.hero-top{max-width:980px;margin:0 auto}
+.hero-top .chip{background:#ffffff1e;color:#fff;border:1px solid #ffffff35;box-shadow:none}
+.hero-top .iconbtn{background:#ffffff20;color:#fff;border:1px solid #ffffff44;box-shadow:none}
+.eq-cover{width:min(940px,100%);display:grid;gap:18px;padding-top:56px;padding-bottom:18px}
+.cover-art{display:grid;justify-items:center;gap:8px}
+.cover-kicker{padding:8px 18px;border-radius:999px;background:#2d1b5270;border:1px solid #fff5;backdrop-filter:blur(8px);font-size:.8rem;letter-spacing:.2em;font-weight:800}
+.cover-logo{display:grid;justify-items:center;gap:6px}
+.cover-logo h1{margin:0;font-size:clamp(56px,11vw,102px);letter-spacing:-.06em;line-height:.88;text-shadow:0 6px 0 #6d3cb8,0 12px 0 #542d95,0 22px 32px #140c2f88;position:relative}
+.cover-logo h1 span{background:linear-gradient(180deg,#fffde0 0,#ffe4b4 42%,#ffc7ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #6c3ab4)}
+.cover-logo .cn{padding:.3rem .9rem;border-radius:999px;background:linear-gradient(180deg,#8a5be1,#6b45b7);border:2px solid #d8c1ff;color:#fff3d0;box-shadow:0 5px 0 #4f318e;font-size:clamp(18px,3vw,28px);letter-spacing:.14em}
+.cover-logo .edition{font-size:.76rem;letter-spacing:.18em;font-weight:900;color:#ffeaa8}
+.world{width:min(760px,100%);height:clamp(250px,34vw,380px);margin-top:8px;filter:drop-shadow(0 18px 26px #150d3070)}
+.cover-caption{padding:8px 14px;border-radius:999px;background:#ffffff1b;border:1px solid #ffffff30;color:#f9efff;font-weight:800;backdrop-filter:blur(10px)}
+.gate{position:relative;margin:0 auto;width:min(620px,100%);background:linear-gradient(180deg,#fffefd,#fbf5ff);border:3px solid #ffe7bf;border-radius:34px;box-shadow:0 12px 0 #d2b7eb,0 30px 60px #1a123e35;padding:26px 22px 20px;overflow:hidden}
+.gate::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% -10%,#fff 0,#fff0 44%),radial-gradient(circle at 0 100%,#ffd7ec55,transparent 30%),radial-gradient(circle at 100% 100%,#d3f0ff55,transparent 30%);pointer-events:none}
+.gate-crest{width:84px;height:84px;margin:-62px auto 6px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#f5e9ff 55%,#caa7f4 100%);box-shadow:0 10px 18px #6d46bf44;border:4px solid #fff}
+.gate .eyebrow{color:#8b71ac;text-align:center}
+.gate h2{margin:4px 0 6px;font-size:clamp(28px,5vw,42px);line-height:1.08;text-align:center;color:#5c3b8d}
+.gate p{margin:0 0 14px;text-align:center;color:#705f84}
+.gate label{display:block;text-align:left;font-weight:900;color:#65478f;margin:12px 0 7px}.gate label span{font-size:.75rem;color:#a08bb9;margin-left:6px}
+.gate-field{display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,#ffffff,#f6efff);border:2px solid #e7daf7;border-radius:999px;padding:10px 14px;box-shadow:inset 0 4px 10px #efe5ff,0 4px 0 #e2d3f3}
+.gate-field span{font-size:1.1rem;color:#916bc7}
+.gate-field input{flex:1;min-width:0;border:none;outline:none;background:transparent;font-size:1.2rem;font-weight:800;color:#4e3577;padding:.15rem 0}
+.see-code{border:none;background:linear-gradient(180deg,#ceb1ff,#ac84ef);color:#fff;border-radius:999px;padding:10px 14px;font-weight:900;box-shadow:0 4px 0 #8a60d5}
+.gate-submit{width:100%;margin-top:16px;min-height:64px;font-size:1.45rem;border-radius:999px}
+.gate-footer{justify-content:center;color:#6c5c7e;font-weight:800;margin-top:12px}
+.status-dot{width:11px;height:11px;border-radius:50%;background:#5cc04d;box-shadow:0 0 0 3px #dff7d9}
+/* home */
+.home{background:radial-gradient(circle at 10% 5%,#f9e9ff 0,transparent 22%),radial-gradient(circle at 96% 12%,#e8fbf8 0,transparent 20%),linear-gradient(180deg,#f8f3ff 0,#f8f5ff 100%)}
+.home .wrap{max-width:920px;padding-bottom:110px}
+.home .top{position:sticky;top:8px;z-index:5;margin-top:2px;background:#ffffffcf;backdrop-filter:blur(12px);border:2px solid #fff;box-shadow:0 8px 0 #dfd1f1,0 18px 30px #61429e14;border-radius:26px;padding:10px 14px}
+.brandmark{background:linear-gradient(180deg,#be9bff,#9065eb);box-shadow:0 5px 0 #7652c9;font-size:22px}
+.player-chip{background:linear-gradient(180deg,#fff,#f2eaff);border:1px solid #eadcf9;box-shadow:0 4px 0 #e2d2f4}
+.banner{padding:22px 22px 18px;border-radius:34px;background:radial-gradient(circle at 70% 22%,#ffd69955,transparent 20%),radial-gradient(circle at 30% 100%,#f5cfff55,transparent 32%),linear-gradient(160deg,#5a34a6 0,#8d61e0 52%,#b081ec 100%);box-shadow:0 10px 0 #cfb7ec,0 26px 46px #4b2c7f30;border:3px solid #f3e4ff;min-height:285px;display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:10px;overflow:hidden;position:relative}
+.banner::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,#ffffff10 100%);pointer-events:none}
+.banner .eyebrow{color:#ffedae}.banner h2{font-size:clamp(30px,5vw,50px);line-height:1.05;margin:6px 0 10px;max-width:10ch;text-shadow:0 4px 12px #2b145766}.banner h2 .lucky{display:block;font-size:1.3em;background:linear-gradient(180deg,#fff5cf,#ffd584 55%,#ffe8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #753fc4)}
+.banner p{font-size:1.02rem;max-width:24ch}.banner .mini-mascot{position:relative;right:auto;bottom:auto;justify-self:center;width:min(250px,34vw);filter:drop-shadow(0 18px 20px #1d0e4470)}
+.stats{display:none!important}
+#premiumHub{display:grid;gap:16px;margin:18px 0 22px}
+.phub-title{position:relative;text-align:center;padding:28px 18px 16px;border-radius:34px;background:linear-gradient(180deg,#fffefd,#fbf3ff);border:3px solid #f1defd;box-shadow:var(--v10-shadow);overflow:hidden}
+.phub-title::before{content:'';position:absolute;left:50%;top:-26px;transform:translateX(-50%);width:168px;height:54px;border-radius:18px;background:linear-gradient(180deg,#8d63df,#6d45bf);border:2px solid #ebd4ff;box-shadow:0 6px 0 #523391}
+.phub-title .emblem{position:absolute;left:50%;top:-14px;transform:translateX(-50%);z-index:1;padding:9px 26px;border-radius:18px;background:linear-gradient(180deg,#8f67e3,#653db6);border:2px solid #f0dcff;color:#fff5c6;font-size:1.55rem;font-weight:1000;letter-spacing:.04em;box-shadow:0 7px 0 #4f2f8f}
+.phub-title p{margin:.4rem auto 0;color:#6b5e80;max-width:34ch}
+.phub-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.phub-card{position:relative;overflow:hidden;background:linear-gradient(180deg,#fffefd,#f7eeff);border:2px solid #fff;border-radius:28px;box-shadow:0 8px 0 #e0d0f2,0 18px 28px #57388815;padding:16px 16px 14px;display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:12px;min-height:136px;text-align:left;cursor:pointer}
+.phub-card::before{content:'';position:absolute;right:-24px;top:-28px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#f3d8ff55,transparent 65%)}
+.phub-card.wide{grid-column:span 1;min-height:148px;background:linear-gradient(180deg,#b97cff,#8754da);color:white;border-color:#ebd3ff;box-shadow:0 8px 0 #6843b2,0 18px 28px #53308530}
+.phub-card .art{width:94px;height:94px;border-radius:24px;display:grid;place-items:center;font-size:48px;background:linear-gradient(180deg,#fff9ff,#eddcff);box-shadow:0 6px 0 #d6c0ee, inset 0 1px 0 #fff}
+.phub-card.wide .art{background:linear-gradient(180deg,#f8e7ff,#e7d2ff)}
+.phub-copy strong{display:block;font-size:clamp(1.25rem,3vw,2rem);line-height:1.08}.phub-copy span{display:block;color:#6d6280;line-height:1.45;font-size:.92rem;margin-top:6px}.phub-card.wide .phub-copy span,.phub-card.wide .phub-copy strong{color:white;text-shadow:0 2px 7px #502d98aa}
+.phub-arrow{align-self:center;justify-self:end;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#ffefaf,#ffca60);box-shadow:0 5px 0 #d48c39;color:#6a3e88;font-size:26px;font-weight:1000}
+.phub-raid{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(circle at 10% 20%,#9f76ff 0,#7c4ee0 14%,transparent 15%),radial-gradient(circle at 0 100%,#d9b0ff44,transparent 22%),linear-gradient(155deg,#4d2485 0,#7f4de0 62%,#6931b6 100%);border:3px solid #efd9ff;box-shadow:0 10px 0 #c9afe9,0 24px 40px #4b2f832a;padding:18px 18px 16px;color:white;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end}
+.phub-raid::before{content:'';position:absolute;left:-40px;bottom:-50px;width:220px;height:220px;background:radial-gradient(circle,#f4d9ff66,transparent 68%)}
+.phub-raid h3{font-size:clamp(2.2rem,5vw,3.5rem);line-height:.95;margin:.2rem 0}.phub-raid p{color:#f1e8ff;margin:.25rem 0 .9rem;max-width:28ch}.phub-raid .btn{min-width:min(320px,100%);font-size:1.3rem;border-radius:999px}.phub-raid .crystal{font-size:112px;filter:drop-shadow(0 12px 18px #150d3860)}
+.phub-progress{display:grid;grid-template-columns:180px 1fr 1fr 1fr;gap:0;border-radius:28px;background:linear-gradient(180deg,#fffefd,#f9f4ff);border:2px solid #fff;box-shadow:var(--v10-shadow);overflow:hidden}.phub-stat{padding:16px 18px;border-right:1px solid #eadff6}.phub-stat:last-child{border-right:none}.phub-level{display:grid;place-items:center;background:linear-gradient(180deg,#8f65e4,#6b44bb);color:#fff}.phub-level .badge{width:92px;height:110px;border-radius:28px;background:linear-gradient(180deg,#f8e9ff,#fff7df 24%,#b88df7 25%,#8c61df 100%);display:grid;place-items:center;box-shadow:0 8px 16px #44236b30;color:#5d3686;font-weight:1000}.phub-level .badge span{display:block;font-size:.9rem}.phub-level .badge b{display:block;font-size:2.15rem;line-height:1}
+.phub-stat small{display:block;color:#806f96;font-weight:900}.phub-stat b{display:block;font-size:2rem;line-height:1.05;color:#5d3d8e;margin:5px 0 10px}.phub-bar{height:14px;border-radius:999px;background:#eee5f6;overflow:hidden;box-shadow:inset 0 0 0 1px #e2d5f2}.phub-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#ffcf66,#8f61e2)}.phub-sub{margin-top:6px;color:#77698b;font-size:.84rem;font-weight:800}
+#v9Hub,.battle-launch,.quest-board,.story-panel,.modes{display:none!important}
+/* map */
+#mapAnchor{margin-top:20px;padding:0 4px 2px;text-align:center}
+#mapAnchor h2{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 6px;padding:12px 28px;border-radius:999px;background:linear-gradient(180deg,#7e53d7,#6940bd);border:2px solid #ebd4ff;box-shadow:0 7px 0 #4f308f;color:#fff;font-size:1.65rem}.map-subtitle{color:#695d7e;font-weight:900;margin-bottom:8px}
+#chapters.world-map-host{display:block}
+.premium-map-shell{border-radius:36px;background:linear-gradient(180deg,#fefcff,#faf3ff);border:3px solid #f1dffb;box-shadow:var(--v10-shadow);padding:14px 14px 18px;overflow:hidden}
+.premium-map-toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:2px 0 12px}.premium-map-chip{padding:9px 15px;border-radius:999px;background:linear-gradient(180deg,#fff,#f2eaff);border:1px solid #eadcf9;box-shadow:0 4px 0 #e2d2f4;color:#6d5298;font-weight:900;font-size:.88rem}
+.premium-map-scroll{overflow:auto;max-height:min(76vh,1400px);padding-right:4px}
+.premium-map-scroll::-webkit-scrollbar{width:10px}.premium-map-scroll::-webkit-scrollbar-thumb{background:#ccb8ea;border-radius:999px;border:2px solid #f7f0ff}
+.premium-map-board{position:relative;width:860px;height:1660px;border-radius:30px;background:radial-gradient(circle at 18% 12%,#c7b4ff 0,#a38ee8 18%,transparent 19%),radial-gradient(circle at 82% 10%,#ffe2aa 0,#ffe2aa 12%,transparent 13%),radial-gradient(circle at 80% 60%,#d2f4ff 0,#d2f4ff 14%,transparent 15%),linear-gradient(180deg,#5b3aab 0,#8d69e0 18%,#8fc0ef 43%,#7fd7c8 66%,#9adcb9 100%);box-shadow:inset 0 0 0 4px #ffffff58,inset 0 35px 95px #fff4;overflow:hidden}
+.premium-map-board:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 0 100%,#ffd3ec55,transparent 28%),radial-gradient(circle at 100% 0,#d2efff55,transparent 24%),radial-gradient(circle at 50% 50%,#ffffff18,transparent 60%);pointer-events:none}
+.premium-map-header{position:absolute;left:50%;top:18px;transform:translateX(-50%);text-align:center;color:#fff;z-index:2}.premium-map-header .logo{font-size:clamp(2.7rem,7vw,4.6rem);font-weight:1000;letter-spacing:-.06em;line-height:.9;background:linear-gradient(180deg,#fffbe2,#ffdca0 42%,#ffc9ff 88%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #6d3bb4) drop-shadow(0 10px 18px #1e103e77)}.premium-map-header .cn{display:inline-block;padding:4px 14px;border-radius:999px;background:#6d43bcdd;border:1px solid #e8d2ff;color:#fff2c3;font-size:1rem;letter-spacing:.12em;margin-top:8px}.premium-map-header .titlebar{display:inline-block;margin-top:14px;padding:12px 26px;border-radius:999px;background:linear-gradient(180deg,#8257da,#693fbc);border:2px solid #efd8ff;box-shadow:0 6px 0 #503091;color:#fff;font-weight:1000;font-size:1.6rem}
+.premium-map-header .sub{margin-top:8px;font-size:.96rem;font-weight:800;color:#fff2ff}
+.premium-map-route{position:absolute;inset:0;pointer-events:none}
+.premium-map-route path.base{fill:none;stroke:#ffefb4;stroke-width:18;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px #fff3c3aa)}
+.premium-map-route path.light{fill:none;stroke:#7f4cdc;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:10 9;opacity:.92}
+.premium-island{position:absolute;width:220px;height:148px;transform:translate(-50%,-50%);pointer-events:none}
+.premium-island::before{content:'';position:absolute;inset:auto 18px 0 18px;height:28px;border-radius:50%;background:#21144236;filter:blur(4px)}
+.premium-island::after{content:'';position:absolute;inset:0;border-radius:46% 54% 50% 50% / 45% 47% 53% 55%;background:linear-gradient(180deg,#ebffe6 0,#bef0ca 20%,#7fcb94 33%,#7a6fbb 34%,#514380 60%,#32295a 100%);box-shadow:0 12px 22px #24154c30,inset 0 12px 20px #ffffff78}
+.premium-island.small{width:180px;height:126px}.premium-island.tall{width:240px;height:172px}.premium-island .spark{position:absolute;inset:auto auto 116px 50%;transform:translateX(-50%);font-size:36px;color:#fff6b2;z-index:1;filter:drop-shadow(0 0 10px #ffed9c)}
+.premium-mascot{position:absolute;left:96px;top:240px;width:158px;height:158px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe8ff,#c7a6ff 64%,#7a56c5);box-shadow:0 14px 28px #34196a44;border:3px solid #f4ddff;z-index:2;color:#fff;font-size:70px}
+.premium-mascot:after{content:'✦';position:absolute;right:14px;top:12px;font-size:22px;color:#ffef9e}
+.premium-node{position:absolute;transform:translate(-50%,-50%);width:214px;border:none;border-radius:26px;padding:14px 14px 16px;background:linear-gradient(180deg,#fffefd,#faf4ff);border:2px solid #fff;box-shadow:0 8px 0 #e1d1f3,0 16px 28px #4e307518;cursor:pointer;text-align:center;color:#51396e;transition:transform .16s ease,box-shadow .16s ease;z-index:3}
+.premium-node:hover{transform:translate(-50%,-54%);box-shadow:0 12px 0 #e1d1f3,0 20px 34px #4e307522}.premium-node:active{transform:translate(-50%,-49%)}
+.premium-node.mastered{background:linear-gradient(180deg,#fffefb,#eefff6);box-shadow:0 8px 0 #cfe7da,0 16px 28px #4e307514}
+.premium-node .orb{width:78px;height:78px;margin:-50px auto 8px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#fff,#ead9ff 65%,#c29df0);border:3px solid #fff;box-shadow:0 10px 18px #6b42bb2f;font-size:38px;color:#754bc5}
+.premium-node .badge{position:absolute;right:-8px;top:-14px;width:42px;height:42px;border-radius:14px;background:linear-gradient(180deg,#8b61e1,#6b42bb);border:2px solid #f0dcff;box-shadow:0 5px 0 #523391;color:#fff8d2;display:grid;place-items:center;font-weight:1000}
+.premium-node .realm{font-size:.75rem;color:#8c75aa;font-weight:1000;letter-spacing:.12em;text-transform:uppercase;line-height:1.2}
+.premium-node .cn{font-size:1.05rem;font-weight:1000;color:#5c3c89;line-height:1.15;margin-top:3px}
+.premium-node .th{font-size:.84rem;color:#6b617b;line-height:1.35;margin-top:5px;min-height:2.2em}
+.premium-node .meter{height:10px;border-radius:999px;background:#eee4f6;overflow:hidden;margin-top:11px}.premium-node .meter i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#a06fee,#5dd7c6)}
+.premium-node .nums{font-size:.84rem;font-weight:900;color:#6b5e81;margin-top:6px}
+.premium-map-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:14px 8px 2px;color:#6d607f;font-size:.85rem;font-weight:800}.premium-map-foot b{color:#593e86}
+/* nav */
+.game-nav{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(92vw,820px);padding:10px;border-radius:34px;background:linear-gradient(180deg,#8c62e0,#6d42be);border:3px solid #eed9ff;box-shadow:0 10px 0 #4f308f,0 22px 40px #3f205f35;gap:0;justify-content:space-between;z-index:20}
+.game-nav button{position:relative;flex:1;border-radius:22px;padding:10px 6px 8px;color:#f7f0ff;background:transparent}.game-nav button span{display:block;font-size:28px;line-height:1.05;margin-bottom:3px}.game-nav .nav-active{background:linear-gradient(180deg,#ffeeb6,#ffca62);color:#5f397e;box-shadow:0 6px 0 #d48c3a, inset 0 1px 0 #fff}
+/* quiz */
+.quiz{background:radial-gradient(circle at 50% 0,#8360d0 0,#5c3ba8 18%,#f7f0ff 19%,#f8f5ff 100%)}
+.quiz .wrap{max-width:920px;padding-top:18px;padding-bottom:110px;position:relative}
+.quiz .wrap:before{content:'';position:absolute;left:0;right:0;top:0;height:210px;border-radius:0 0 34px 34px;background:radial-gradient(circle at 50% 0,#8b6de1 0,#6b45ba 46%,#6b45ba 58%,transparent 58%);z-index:0;pointer-events:none}
+.quiz .wrap>*{position:relative;z-index:1}
+.game-header{padding:12px 14px;border-radius:28px;background:linear-gradient(180deg,#ffffff,#f3eaff);border:2px solid #fff;box-shadow:0 8px 0 #dfd0f2;align-items:center}
+.game-header .track{height:16px;background:#4c2c89;border:2px solid #e9d5ff;box-shadow:inset 0 3px 8px #231242}.game-header .fill{background:linear-gradient(90deg,#ff79d2,#e9ffb7 45%,#59d1c1 100%)}
+.hud{padding:10px 12px;border-radius:22px;background:linear-gradient(180deg,#ffffff,#f5ecff);border:2px solid #fff;box-shadow:0 8px 0 #e1d3f3}.hud .chip,.hud .btn{min-height:42px}.hud .clock{background:linear-gradient(180deg,#fff7d5,#ffe8a8);color:#6a4587}
+.npc-line{display:flex;gap:12px;align-items:center;margin:14px 0 10px;padding:12px 16px;border-radius:24px;background:linear-gradient(180deg,#fff8ff,#f5ecff);border:2px solid #f3ddff;box-shadow:0 8px 0 #ead7f5}.npc-bunny{flex:none;width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#fff,#f3dfff 56%,#c09ef3);box-shadow:0 8px 0 #dac4ee;font-size:42px}
+.question-card{padding:22px 18px 20px;border:3px solid #f3ddff;border-radius:32px;background:linear-gradient(180deg,#fffdfd,#faf3ff);box-shadow:0 10px 0 #dccbf0,0 26px 40px #4f2e7d18;overflow:visible}
+.question-card:before{content:'';position:absolute;left:50%;top:-16px;transform:translateX(-50%);width:96px;height:32px;border-radius:20px;background:linear-gradient(180deg,#a57bf3,#7a4fcf);border:2px solid #f0dcff;box-shadow:0 5px 0 #56349e}
+.question-card:after{content:'✦';position:absolute;left:50%;top:-11px;transform:translateX(-50%);color:#fff0b6;font-size:20px;font-weight:1000}
+.q-label{margin-bottom:12px}.q-label span{padding:6px 12px;border-radius:999px;background:linear-gradient(180deg,#efe3ff,#ffffff);border:1px solid #eadcf9;box-shadow:0 4px 0 #e2d2f4;font-weight:900;color:#6d539a}
+.question-card h2{font-size:clamp(30px,4vw,44px);line-height:1.28;color:#2f1d5b;margin:10px 0 12px}
+.qthai{margin-top:6px}
+#choiceArea .prompt{font-size:1rem;color:#6c5d83}
+.options{gap:12px}
+.option{min-height:76px;border-radius:22px;background:linear-gradient(180deg,#ffffff,#f6efff);border:2px solid #e5d7f6;box-shadow:0 6px 0 #e1d2f3;font-size:1.18rem;padding:14px 16px 14px 14px;gap:14px}
+.option .letter{width:48px;height:48px;border-radius:16px;background:linear-gradient(180deg,#c4abff,#9b7ae9);box-shadow:0 5px 0 #7a5bc5;color:#fff;font-size:1.15rem;flex:none}
+.option.selected{border-color:#bc9ff1;box-shadow:0 6px 0 #d3c2ef,0 0 0 4px #efe6ff inset}
+.option.right{background:linear-gradient(180deg,#efffe8,#d7ffcc);border-color:#87da78;box-shadow:0 6px 0 #b5e4a0}
+.option.right .letter{background:linear-gradient(180deg,#7ce473,#4cbc51);box-shadow:0 5px 0 #2e8b3a}
+.option.wrong{background:linear-gradient(180deg,#fff0f4,#ffd8df);border-color:#f0a3b8;box-shadow:0 6px 0 #f2c1cc}
+.option.wrong .letter{background:linear-gradient(180deg,#ff91a8,#eb5777);box-shadow:0 5px 0 #ba3050}
+.confirm{width:100%;min-height:58px;border-radius:999px;font-size:1.15rem;margin-top:16px}.choice-hint{font-weight:800;color:#8a7ea0;text-align:center}
+.feedback{margin-top:18px;border-radius:24px;padding:16px 16px 18px;background:linear-gradient(180deg,#fff9ea,#fff0d9);border:2px solid #f4dca6;box-shadow:0 8px 0 #efdeb6}.feedback.good{background:linear-gradient(180deg,#efffe8,#e6fff0);border-color:#bbe4d1;box-shadow:0 8px 0 #caebd8}.feedback.bad{background:linear-gradient(180deg,#fff9ea,#fff0d9);border-color:#f2d09a;box-shadow:0 8px 0 #efd8ad}.feedback h3{font-size:1.2rem;color:#5a3a88}.compare-box,.details{border-radius:18px;background:#ffffffc8;border:1px solid #eddcf9;padding:12px 14px;margin-top:12px}.quiz-bottom{margin-top:20px}.quiz-bottom .btn{border-radius:999px}
+.helper{display:none}
+/* study + dialogs smaller tweaks */
+.study{background:radial-gradient(circle at 50% 0,#8c6ce2 0,#5c3ea6 18%,#f8f3ff 19%,#f8f5ff 100%)}
+.study .top,.study-hero,.study-controls,.tabbar,.study-card,#studyContent>*,dialog,.setup-card,.final-card,.ink-panel,.ink-cover,.raid-panel,.raid-cover{border:2px solid #fff;box-shadow:0 8px 0 #e0d1f2,0 22px 36px #532d8416}
+.study-hero{background:linear-gradient(155deg,#5d37aa,#9162e1);color:white}
+.study-controls,.tabbar button{background:linear-gradient(180deg,#fff,#f2eaff)}
+/* responsive */
+@media (max-width:860px){
+  .banner{grid-template-columns:1fr;text-align:left;min-height:auto}.banner .mini-mascot{width:min(220px,56vw)}
+  .phub-grid{grid-template-columns:1fr 1fr}.phub-progress{grid-template-columns:150px 1fr 1fr 1fr}.phub-raid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero{padding-top:12px}.eq-cover{padding-top:48px}.cover-logo h1{font-size:clamp(54px,17vw,90px)}.world{height:260px}.gate{padding:22px 16px 18px}.gate h2{font-size:2.1rem}
+  .banner{padding:18px 18px 14px}.banner h2{max-width:none}.banner .mini-mascot{justify-self:center;width:180px}
+  .phub-title{padding:24px 14px 14px}.phub-title .emblem{font-size:1.25rem;padding:8px 20px}
+  .phub-grid{grid-template-columns:1fr}.phub-card,.phub-card.wide{grid-column:auto;min-height:120px;grid-template-columns:78px 1fr 42px}.phub-card .art{width:76px;height:76px;font-size:38px}.phub-copy strong{font-size:1.1rem}
+  .phub-progress{grid-template-columns:1fr}.phub-level{padding:14px 10px}.phub-level .badge{width:100px;height:100px;border-radius:24px}.phub-stat{border-right:none;border-top:1px solid #eadff6}.phub-stat:first-of-type{border-top:none}
+  #mapAnchor h2{font-size:1.4rem;padding:10px 20px}.premium-map-board{width:720px;height:1620px}.premium-node{width:190px}.premium-map-header .titlebar{font-size:1.35rem}
+  .game-nav{width:calc(100vw - 18px);padding:8px}.game-nav button{font-size:.83rem}.game-nav button span{font-size:24px}
+  .question-card h2{font-size:2rem}.option{font-size:1.08rem;min-height:68px}.option .letter{width:42px;height:42px}.npc-line{padding:10px 12px}.npc-bunny{width:68px;height:68px;font-size:36px}
+}
+</style>
+
 </head>
 <body><main class="shell" id="app">
 <section id="intro" class="view hero"><canvas id="sky" class="sky" aria-hidden="true"></canvas><div class="hero-top"><span class="chip">✦ CRYSTAL ACADEMY · SEASON 05</span><button class="iconbtn sound" aria-label="เปิดหรือปิดเสียง">🔇</button></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="hero-content eq-cover"><div class="cover-art"><div class="cover-kicker"><span>✦</span> A MAGICAL STUDY ADVENTURE</div><div class="cover-logo"><h1><span>EyeQuest</span></h1><div class="cn">眼科魔法学院</div><span class="edition">GRAND FINAL</span></div><div class="world" aria-hidden="true"><svg viewBox="0 0 600 390" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8f5dd"/><stop offset="1" stop-color="#77b8b4"/></linearGradient><linearGradient id="rock" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#7e75ce"/><stop offset="1" stop-color="#342654"/></linearGradient><linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ac91ea"/><stop offset=".45" stop-color="#fff0ff"/><stop offset="1" stop-color="#9780d8"/></linearGradient><linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9b9f1"/><stop offset="1" stop-color="#7149ca"/></linearGradient><radialGradient id="portal"><stop stop-color="#fff8ce"/><stop offset=".35" stop-color="#c6fcff"/><stop offset="1" stop-color="#956be2"/></radialGradient><radialGradient id="aura"><stop stop-color="#e4c4ff" stop-opacity=".6"/><stop offset="1" stop-color="#d6b4ff" stop-opacity="0"/></radialGradient><linearGradient id="cape" x1="0" x2="1" y2="1"><stop stop-color="#b6a2ff"/><stop offset="1" stop-color="#6245b3"/></linearGradient><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#f4d9e8"/></linearGradient></defs><circle cx="300" cy="172" r="181" fill="url(#aura)"/><g class="magic" opacity=".55" fill="none" stroke="#e8d4ff"><circle cx="300" cy="170" r="150" stroke-dasharray="7 12" stroke-width="2"/><circle cx="300" cy="170" r="164" stroke-width=".8"/><path d="M300 4l7 14-7 14-7-14zM300 308l7 14-7 14-7-14zM134 170l14-7 14 7-14 7zM438 170l14-7 14 7-14 7z" fill="#ffecb6"/></g><g class="island"><ellipse cx="300" cy="354" rx="173" ry="14" fill="#1e1746" opacity=".38"/><path d="M84 280Q140 252 300 254T516 280L449 320 391 341 308 363 225 338 144 319Z" fill="url(#rock)"/><path d="M84 280L144 319 168 285 225 338 256 298 308 363 352 297 391 341 437 285 449 320 516 280" fill="#a99bd4" opacity=".23"/><ellipse cx="300" cy="273" rx="216" ry="50" fill="url(#grass)"/><ellipse cx="300" cy="270" rx="190" ry="36" fill="#d5ffe8" opacity=".4"/><path d="M263 280L283 225H320L355 280 319 299H287Z" fill="#fbe3c2"/><g fill="#a2ebd1" stroke="#71b8ac" stroke-width="3"><path d="M120 275V225M109 246Q92 210 120 193Q146 215 131 246Z"/><path d="M472 280V215M455 244Q434 211 471 181Q504 215 488 244Z"/></g><g><rect x="159" y="151" width="78" height="115" rx="10" fill="url(#tower)"/><path d="M145 157L198 85 250 157Z" fill="url(#roof)"/><path d="M198 85L198 66" stroke="#ffebba" stroke-width="4"/><circle cx="198" cy="63" r="6" fill="#ffdf84"/><rect x="186" y="176" width="25" height="42" rx="12" fill="#6c53a8"/><path d="M198 178V217M186 197H211" stroke="#e4c4ff" stroke-width="2"/><rect x="363" y="151" width="78" height="115" rx="10" fill="url(#tower)"/><path d="M350 157L402 85 455 157Z" fill="url(#roof)"/><path d="M402 85V66" stroke="#ffebba" stroke-width="4"/><circle cx="402" cy="63" r="6" fill="#ffdf84"/><rect x="389" y="176" width="25" height="42" rx="12" fill="#6c53a8"/><path d="M402 178V217M389 197H414" stroke="#e4c4ff" stroke-width="2"/></g><path d="M216 259V146Q216 88 300 63Q384 88 384 146V259Z" fill="url(#tower)"/><path d="M201 148Q211 77 300 51Q389 77 399 148L384 151Q368 93 300 75Q232 93 216 151Z" fill="url(#roof)"/><path d="M250 259V175Q250 128 300 109Q350 128 350 175V259Z" fill="#594294" stroke="#fff0ca" stroke-width="5"/><path class="ring" d="M261 256V178Q261 140 300 122Q339 140 339 178V256Z" fill="url(#portal)"/><ellipse class="ring" cx="300" cy="192" rx="23" ry="39" fill="#fbffff" opacity=".35"/><path d="M278 105Q300 86 322 105L300 115Z" fill="#fff2bd"/><g fill="#ffe8a6"><circle cx="227" cy="235" r="5"/><circle cx="373" cy="235" r="5"/><path d="M126 265l3-10 3 10 10 3-10 3-3 10-3-10-10-3Z"/><path d="M459 255l3-10 3 10 10 3-10 3-3 10-3-10-10-3Z"/></g><g class="mascot" transform="translate(0 0)"><ellipse cx="300" cy="291" rx="48" ry="10" fill="#76538f" opacity=".26"/><path d="M270 263L245 286Q299 312 355 286L330 261Z" fill="url(#cape)" stroke="#5d449b" stroke-width="2"/><ellipse cx="300" cy="267" rx="31" ry="23" fill="#fff1de"/><path d="M269 239Q251 214 263 207Q278 204 290 232M331 239Q349 214 337 207Q322 204 310 232" fill="url(#fur)" stroke="#ad83c4" stroke-width="2"/><ellipse cx="300" cy="241" rx="42" ry="32" fill="url(#fur)" stroke="#c29dd1" stroke-width="2"/><ellipse cx="276" cy="251" rx="9" ry="5" fill="#f3a5bd"/><ellipse cx="324" cy="251" rx="9" ry="5" fill="#f3a5bd"/><g class="blink" fill="#3c2d63"><ellipse cx="285" cy="238" rx="6" ry="8"/><ellipse cx="315" cy="238" rx="6" ry="8"/></g><g fill="none" stroke="#875eb5" stroke-width="2.3"><circle cx="284" cy="239" r="12"/><circle cx="316" cy="239" r="12"/><path d="M296 239H304"/></g><path d="M296 251Q300 256 304 251" stroke="#745491" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M264 224L299 185 338 224Q299 236 264 224Z" fill="url(#cape)" stroke="#7154b0" stroke-width="2"/><path d="M297 196l3-10 3 10 10 3-10 3-3 10-3-10-10-3Z" fill="#ffdc8a"/><path d="M300 274l-7-5 7-6 7 6Z" fill="#ffd37b"/><path d="M343 272L370 234" stroke="#aa7b51" stroke-width="4" stroke-linecap="round"/><path d="M369 225l4 9 10 1-8 7 2 10-9-5-9 5 2-10-8-7 10-1Z" fill="#fff6b8" stroke="#ffbf69" stroke-width="2"/></g></g><g class="orb" fill="#fff2a3"><path d="M94 111l5-13 5 13 13 5-13 5-5 13-5-13-13-5Z"/><path d="M498 125l4-9 4 9 9 4-9 4-4 9-4-9-9-4Z"/><circle cx="158" cy="49" r="4"/><circle cx="452" cy="66" r="4"/></g></svg></div><div class="cover-caption"><span>✧</span> 154 ข้อสอบ · 17 บท · 1 โลกเวทมนตร์ <span>✧</span></div></div><div class="gate"><div class="gate-crest" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 3L58 17V42L32 60 6 42V17Z" fill="#6e4aa9" stroke="#ffdea0" stroke-width="2"/><path d="M32 12L47 29 32 51 17 29Z" fill="#b9ecff" stroke="#fff2bd" stroke-width="2"/><path d="M32 12V51L47 29Z" fill="#9483df"/><path d="M17 29H47L32 12Z" fill="#f1fdff" opacity=".8"/><path d="M9 10L11 16 17 18 11 20 9 26 7 20 1 18 7 16Z" fill="#ffecb3"/></svg></div><div class="eyebrow gate-eyebrow">PRIVATE ADVENTURE</div><h2>ประตูสู่โลกเวทมนตร์</h2><p>สวัสดีนักเวท! ใส่บัญชีของคุณเพื่อเริ่มภารกิจ</p><form id="gateForm" autocomplete="off"><label for="gateUser">ชื่อผู้เล่น <span>PLAYER ID</span></label><div class="gate-field"><span aria-hidden="true">♙</span><input id="gateUser" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="ชื่อผู้เล่น" required maxlength="40"></div><label for="gatePass">รหัสผ่าน <span>ACCESS CODE</span></label><div class="gate-field"><span aria-hidden="true">✧</span><input id="gatePass" name="password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="••••" required maxlength="16"><button type="button" class="see-code" id="seeCode" aria-label="แสดงรหัสผ่าน" aria-pressed="false">แสดง</button></div><p id="gateError" class="gate-error" role="alert" hidden>ชื่อผู้เล่นหรือรหัสผ่านไม่ถูกต้อง</p><button class="btn gold gate-submit" id="enter" type="submit"><span>✦</span> เข้าสู่เกม <span>→</span></button></form><div class="gate-footer"><span class="status-dot"></span> บันทึกการผจญภัยในอุปกรณ์นี้</div></div></div></section>
@@ -577,6 +746,121 @@ function results(w){let list=items(s.key);let p=el('section','ink-cover');p.appe
   const prev=window.renderHome;
   window.renderHome=function(){ if(prev) prev(); simplifyHome(); };
   if(document.getElementById('home') && !document.getElementById('home').hidden) window.renderHome();
+})();
+</script>
+
+
+<script id="premiumV10Script">
+(function(){
+  const meta={
+    '1':{realm:'SCROLL TOWN',cn:'绪论',th:'หมู่บ้านคัมภีร์',icon:'📜'},
+    '2':{realm:'EYE OBSERVATORY',cn:'眼的解剖与生理',th:'หอดูดาวกายวิภาค',icon:'👁️'},
+    '3':{realm:'MERIDIAN TEMPLE',cn:'眼与脏腑经络',th:'วิหารเส้นลมปราณ',icon:'☯️'},
+    '4':{realm:'CAUSE GROVE',cn:'病因病机',th:'ป่าเหตุและกลไกโรค',icon:'🍃'},
+    '5':{realm:'DIAGNOSTIC TOWER',cn:'眼科诊法',th:'หอวินิจฉัย',icon:'🔎'},
+    '6':{realm:'HEALING ATELIER',cn:'眼科治疗',th:'อาณาจักรการรักษา',icon:'🪄'},
+    '7':{realm:'GUARDIAN GARDEN',cn:'调护与预防',th:'สวนป้องกันโรค',icon:'🌿'},
+    '8':{realm:'LID BUNNY',cn:'胞睑疾病',th:'หมู่บ้านโรคเปลือกตา',icon:'🐰'},
+    '9':{realm:'TEAR HARBOR',cn:'两眦疾病',th:'ท่าเรือน้ำตา',icon:'💧'},
+    '10':{realm:'MOON SCLERA BAY',cn:'白睛疾病',th:'อ่าวตาขาว',icon:'🌙'},
+    '11':{realm:'CORNEA GLACIER',cn:'黑睛疾病',th:'ธารน้ำแข็งกระจกตา',icon:'❄️'},
+    '12':{realm:'IRIS RAINBOW GATE',cn:'黄仁疾病',th:'ประตูม่านตา',icon:'🌈'},
+    '13':{realm:'CRYSTAL LENS MINE',cn:'晶珠疾病',th:'เหมืองเลนส์ตา',icon:'💎'},
+    '14':{realm:'AZURE CYCLONE',cn:'青光眼相关内障',th:'ป้อมต้อหิน',icon:'🌀'},
+    '15':{realm:'CLOUD ETHER KEEP',cn:'神膏疾病',th:'ปราสาทวุ้นตา',icon:'☁️'},
+    '16':{realm:'RETINA STARFIELD',cn:'视衣疾病',th:'ดินแดนจอประสาทตา',icon:'🌌'},
+    '17':{realm:'OPTIC THUNDER',cn:'目系疾病',th:'ยอดเขาประสาทตา',icon:'⚡'},
+    'M':{realm:'MYSTERY EXAM',cn:'Maybe Exam',th:'ด่านพิเศษ',icon:'🔮'}
+  };
+  const coords={
+    '1':[23,22],'2':[53,18],'3':[77,24],
+    '4':[68,39],'5':[48,36],'6':[24,37],
+    '7':[23,54],'8':[50,56],'9':[76,58],
+    '10':[70,75],'11':[46,74],'12':[23,71],
+    '13':[26,92],'14':[50,95],'15':[76,97],
+    '16':[69,115],'17':[45,118],'M':[20,127]
+  };
+  const islands={
+    '1':'small','2':'small','3':'small','4':'small','5':'small','6':'small','7':'small','8':'small','9':'small',
+    '10':'small','11':'small','12':'small','13':'tall','14':'small','15':'tall','16':'small','17':'small','M':'small'
+  };
+  function qCount(id){const qs=BANK.filter(q=>q.ch===id); const m=qs.filter(q=>state.mastered[q.id]).length; return {qs,m,p:qs.length?Math.round(m/qs.length*100):0};}
+  function qsWeak(){return BANK.filter(q=>!state.mastered[q.id]).length}
+  function qsWrong(){return BANK.filter(q=>state.records[q.id]?.last===false).length}
+  function bookmarks(){return Object.values(state.bookmarks||{}).filter(Boolean).length}
+  function levelInfo(){const xp=state.xp||0; return {level:Math.max(1,Math.floor(xp/120)+1), base:Math.floor(xp/120)*120, next:Math.floor(xp/120)*120+120};}
+  function clickSel(sel){document.querySelector(sel)?.click()}
+  function buildPremiumHub(){
+    const old=document.getElementById('premiumHub'); if(old) old.remove();
+    const anchor=document.getElementById('mapAnchor'); if(!anchor) return;
+    const wrap=document.createElement('section'); wrap.id='premiumHub';
+    const title=document.createElement('div'); title.className='phub-title';
+    title.innerHTML='<div class="emblem">QUEST HUB</div><h3 style="margin:.2rem 0 0;font-size:2.15rem;color:#563783">ศูนย์ภารกิจการเรียนรู้</h3><p>เลือกโหมดที่ต้องการ แล้วออกผจญภัยในโลกแห่งการเรียนรู้กับ EyeQuest!</p>';
+    wrap.append(title);
+    const grid=document.createElement('div'); grid.className='phub-grid';
+    const cards=[
+      ['wide','📚','เล่นเร็ว 10 ข้อ','เริ่มฝึกทันทีแบบสุ่ม 10 ข้อ',()=>clickSel('#quick')],
+      ['wide','📝','สอบจริง 20 ข้อ','โหมดสนามสอบจำลอง',()=>clickSel('#examStart')],
+      ['','📖','ห้องเรียน','เปิดบทเรียนและไฮไลต์',()=>clickSel('#studyHome')],
+      ['','✍️','ฝึกเขียนจีน','เข้าสนามฝึกเขียน Apple Pencil',()=>document.querySelector('.ink-launch .btn')?.click()],
+      ['','🎯','ทบทวนข้อผิด','ดูและแก้ไขข้อที่ทำผิด',()=>clickSel('#mistakes')],
+      ['','⭐','สมุดปักหมุด','รวมข้อที่ปักหมุดเก็บไว้',()=>clickSel('#bookmarks')],
+    ];
+    cards.forEach(([wide,art,t,s,fn])=>{const c=document.createElement('button'); c.className='phub-card '+(wide||''); c.innerHTML=`<div class="art">${art}</div><div class="phub-copy"><strong>${t}</strong><span>${s}</span></div><div class="phub-arrow">›</div>`; c.onclick=fn; grid.append(c)});
+    wrap.append(grid);
+    const raid=document.createElement('div'); raid.className='phub-raid';
+    raid.innerHTML='<div><div class="eyebrow" style="color:#ffe9a6">NEW SEASON VI</div><h3>Crystal Raid</h3><p>ลุยดันเจี้ยนปราบบอสด้วยความรู้จักษุศาสตร์</p></div><div class="crystal">💎</div>';
+    const raidBtn=document.createElement('button'); raidBtn.className='btn gold'; raidBtn.textContent='⚔ เข้าสู่สนามรบ →'; raidBtn.onclick=()=>document.querySelector('.battle-launch .btn')?.click(); raid.append(raidBtn); wrap.append(raid);
+    const lv=levelInfo(); const next=lv.next; const base=lv.base; const span=Math.max(1,next-base); const pct=Math.max(0,Math.min(100,((state.xp||0)-base)/span*100)); const mastered=(document.getElementById('master')?.textContent||'0 / 154').split('/').map(s=>s.trim()); const done=parseInt(mastered[0]||'0',10), total=parseInt(mastered[1]||'154',10), acc = state.total ? Math.round((state.correct/state.total)*100) : Math.round(done/Math.max(1,total)*100);
+    const prog=document.createElement('div'); prog.className='phub-progress';
+    prog.innerHTML=`<div class="phub-level"><div class="badge"><div><span>Lv.</span><b>${lv.level}</b></div></div></div>
+      <div class="phub-stat"><small>XP สะสม</small><b>${state.xp||0} XP</b><div class="phub-bar"><i style="width:${pct}%"></i></div><div class="phub-sub">${state.xp||0} / ${next}</div></div>
+      <div class="phub-stat"><small>ความคืบหน้าโดยรวม</small><b>${acc}%</b><div class="phub-bar"><i style="width:${acc}%"></i></div><div class="phub-sub">ทบทวนต่อทันที ${qsWeak()} ข้อ</div></div>
+      <div class="phub-stat"><small>เชี่ยวชาญแล้ว</small><b>${done} ข้อ</b><div class="phub-bar"><i style="width:${Math.max(0,Math.min(100,done/Math.max(1,total)*100))}%"></i></div><div class="phub-sub">ปักหมุดไว้ ${bookmarks()} ข้อ · ผิดล่าสุด ${qsWrong()} ข้อ</div></div>`;
+    wrap.append(prog);
+    anchor.before(wrap);
+  }
+  function buildMap(){
+    const host=document.getElementById('chapters'); if(!host) return; host.className='world-map-host'; host.replaceChildren();
+    const shell=document.createElement('section'); shell.className='premium-map-shell';
+    const chips=document.createElement('div'); chips.className='premium-map-toolbar'; ['🎮 เกมอ่านง่าย','🕹️ แตะเมืองเพื่อเล่น','✨ ฟีลผจญภัย 3D'].forEach(t=>{const c=document.createElement('div'); c.className='premium-map-chip'; c.textContent=t; chips.append(c)}); shell.append(chips);
+    const scroll=document.createElement('div'); scroll.className='premium-map-scroll'; const board=document.createElement('div'); board.className='premium-map-board';
+    const head=document.createElement('div'); head.className='premium-map-header'; head.innerHTML='<div class="logo">EyeQuest</div><div class="cn">眼科魔法学院</div><div class="titlebar">แผนที่โลก · เลือกเมือง</div><div class="sub">เลือกบทเรียนโรคตาเพื่อออกผจญภัย</div>'; board.append(head);
+    const mascot=document.createElement('div'); mascot.className='premium-mascot'; mascot.textContent='🐰'; board.append(mascot);
+    const svgNS='http://www.w3.org/2000/svg'; const svg=document.createElementNS(svgNS,'svg'); svg.setAttribute('class','premium-map-route'); svg.setAttribute('viewBox','0 0 860 1660'); const p1=document.createElementNS(svgNS,'path'); p1.setAttribute('class','base'); const p2=document.createElementNS(svgNS,'path'); p2.setAttribute('class','light'); const pts=CHAPTERS.map(c=>coords[c.id]).filter(Boolean).map(([x,y])=>[x*8.6,y*13]); let d=''; pts.forEach((p,i)=>d+=(i?' L ':'M ')+p[0]+' '+p[1]); p1.setAttribute('d',d); p2.setAttribute('d',d); svg.append(p1,p2); board.append(svg);
+    CHAPTERS.forEach(c=>{
+      const [x,y]=coords[c.id]; const island=document.createElement('div'); island.className='premium-island '+(islands[c.id]||''); island.style.left=x+'%'; island.style.top=y+'%'; island.innerHTML='<div class="spark">✦</div>'; board.append(island);
+      const st=qCount(c.id); const m=meta[c.id]||{realm:c.title,cn:c.title,th:'',icon:'🏠'}; const node=document.createElement('button'); node.className='premium-node'+(st.m===st.qs.length&&st.qs.length?' mastered':''); node.style.left=x+'%'; node.style.top=`calc(${y}% - 10px)`; node.innerHTML=`<div class="badge">${c.id==='M'?'★':c.id}</div><div class="orb">${m.icon}</div><div class="realm">${m.realm}</div><div class="cn" lang="zh-Hans">${m.cn}</div><div class="th">${m.th}</div><div class="meter"><i style="width:${st.p}%"></i></div><div class="nums">${st.m}/${st.qs.length} mastered</div>`; node.onclick=()=>openSetup(st.qs,c.title); board.append(node);
+    });
+    scroll.append(board); shell.append(scroll); const foot=document.createElement('div'); foot.className='premium-map-foot'; foot.innerHTML='<span>💡 <b>เคล็ดลับ:</b> เริ่มจากบทต้น ๆ แล้วค่อยไปบทโรคตา</span><span>🏁 <b>เป้าหมายวันนี้:</b> เก็บคริสตัลให้ได้อย่างน้อย 1 เมือง</span>'; shell.append(foot); host.append(shell);
+    const title=document.querySelector('#mapAnchor h2'); if(title) title.textContent='แผนที่โลก · เลือกเมือง'; const sub=document.querySelector('#mapAnchor small'); if(sub){sub.className='map-subtitle'; sub.textContent='เลือกบทเรียนโรคตาเพื่อออกผจญภัย';}
+  }
+  function upgradeHome(){
+    const b=document.querySelector('#home .banner');
+    if(b && !b.dataset.premium){
+      b.dataset.premium='1';
+      const h2=b.querySelector('h2'); if(h2) h2.innerHTML='ยินดีต้อนรับ <span class="lucky">Lucky!</span>พร้อมลงสนามสอบแล้วหรือยัง?';
+      const p=b.querySelector('p'); if(p) p.textContent='เตรียมคาถาให้พร้อม แล้วท้าทายความจำกับมิมิ!';
+      const eye=b.querySelector('.eyebrow'); if(eye) eye.textContent='CRYSTAL ACADEMY · SEASON 05';
+      document.querySelectorAll('#home .hero-buttons').forEach(el=>el.remove());
+    }
+    buildPremiumHub(); buildMap();
+  }
+  function upgradeIntro(){
+    const btn=document.getElementById('seeCode'); if(btn) btn.textContent='👁';
+    const user=document.getElementById('gateUser'); if(user) user.value='lucky';
+    const pass=document.getElementById('gatePass'); if(pass && !pass.value) pass.value='2547';
+  }
+  function upgradeQuiz(){
+    const qhint=document.getElementById('choiceHint'); if(qhint) qhint.textContent='แตะปุ่ม A/B/C/D หรือแตะตัวเลือก แล้วกดยืนยัน';
+  }
+  const prevRenderHome=window.renderHome;
+  window.renderHome=function(){ if(prevRenderHome) prevRenderHome(); upgradeHome(); };
+  const prevShow=window.show;
+  if(typeof prevShow==='function'){
+    window.show=function(id){ prevShow(id); if(id==='home') upgradeHome(); if(id==='intro') upgradeIntro(); if(id==='quiz') upgradeQuiz(); };
+  }
+  window.addEventListener('load',()=>{upgradeIntro(); if(document.getElementById('home') && !document.getElementById('home').hidden) upgradeHome(); upgradeQuiz();});
 })();
 </script>
 
